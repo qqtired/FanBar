@@ -16,3 +16,5 @@ The requirements in [#269](https://github.com/helson-lin/FanBar/issues/269) and 
 - Check panel, CLI, widget and notifications. Use localized strings and existing warning and retry controls. No visual redesign.
 - Run targeted failing and passing tests, pinned formatting and lint, warnings-as-errors build, unused scan, precommit, all tests with coverage and scripts/coverage-report.py --base origin/main --min-diff 60. Signed hardware and cross-platform UI checks remain pending.
 - Submit one focused follow-up on the contributor branch, verify the SHA, seek independent review then ask helson-lin for another review. Leave Draft and CLA unchanged. No installed app changes. Reverting the follow-up restores the previously reviewed behavior.
+
+AC-1/4/6 combined. Under a continuous mixed mode, a slow sample must never suppress a safety release. Check permission and thermal pressure before discarding the correction. With permission intact, one discard allows a fresh pair, while repeated stale pairs without verified control must release and never loop. Test delayed mode reads in both approval states and a healthy read between episodes.
